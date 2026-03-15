@@ -1,0 +1,108 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 YaBrowser/25.12.0.0 Safari/537.36" version="29.6.1">
+  <diagram name="Страница-1" id="xXBwXHmzf9rgCJMkSnaF">
+    <mxGraphModel dx="1783" dy="980" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="JK3a21RiRbw5Lth8xx40-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="" vertex="1">
+          <mxGeometry height="340" width="930" x="80" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="JK3a21RiRbw5Lth8xx40-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1" value="As-Is" vertex="1">
+          <mxGeometry height="30" width="60" x="90" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="JK3a21RiRbw5Lth8xx40-15" edge="1" parent="1" source="JK3a21RiRbw5Lth8xx40-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="JK3a21RiRbw5Lth8xx40-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JK3a21RiRbw5Lth8xx40-3" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Пациент" vertex="1">
+          <mxGeometry height="60" width="30" x="240" y="205.0044444444443" as="geometry" />
+        </mxCell>
+        <mxCell id="JK3a21RiRbw5Lth8xx40-4" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeLast=0;collapsible=1;marginBottom=0;" value="Кассир" vertex="1">
+          <mxGeometry height="200" width="140" x="380" y="130.00444444444435" as="geometry" />
+        </mxCell>
+        <mxCell id="JK3a21RiRbw5Lth8xx40-5" parent="JK3a21RiRbw5Lth8xx40-4" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="Прием оплаты (ККМ)" vertex="1">
+          <mxGeometry height="30" width="140" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="JK3a21RiRbw5Lth8xx40-6" parent="JK3a21RiRbw5Lth8xx40-4" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="Запись в Excel (Учет)" vertex="1">
+          <mxGeometry height="30" width="140" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="JK3a21RiRbw5Lth8xx40-7" parent="JK3a21RiRbw5Lth8xx40-4" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="Ручной ввод в 1С" vertex="1">
+          <mxGeometry height="30" width="140" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="JK3a21RiRbw5Lth8xx40-8" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" value="ККМ" vertex="1">
+          <mxGeometry height="60" width="70" x="670" y="140.00444444444435" as="geometry" />
+        </mxCell>
+        <mxCell id="JK3a21RiRbw5Lth8xx40-9" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" value="Файловый сервер" vertex="1">
+          <mxGeometry height="60" width="70" x="670" y="215.0044444444443" as="geometry" />
+        </mxCell>
+        <mxCell id="JK3a21RiRbw5Lth8xx40-10" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" value="1С: Бухгалтерия (Файловая)" vertex="1">
+          <mxGeometry height="80" width="120" x="645" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="JK3a21RiRbw5Lth8xx40-11" edge="1" parent="1" source="JK3a21RiRbw5Lth8xx40-4" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.2;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;edgeStyle=orthogonalEdgeStyle;" target="JK3a21RiRbw5Lth8xx40-8" value="OLE/TCP">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JK3a21RiRbw5Lth8xx40-12" edge="1" parent="1" source="JK3a21RiRbw5Lth8xx40-4" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.6;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;edgeStyle=orthogonalEdgeStyle;" target="JK3a21RiRbw5Lth8xx40-9" value="Вручную">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JK3a21RiRbw5Lth8xx40-13" edge="1" parent="1" source="JK3a21RiRbw5Lth8xx40-4" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.9;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;edgeStyle=orthogonalEdgeStyle;" target="JK3a21RiRbw5Lth8xx40-10" value="Вручную (дубль)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JK3a21RiRbw5Lth8xx40-14" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" value="&lt;b&gt;Риски&lt;/b&gt;: Избыточность, ошибки ввода, PII в Excel и логах 1С без контроля." vertex="1">
+          <mxGeometry height="40" width="340" x="365" y="380.0044444444443" as="geometry" />
+        </mxCell>
+        <mxCell id="JK3a21RiRbw5Lth8xx40-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="" vertex="1">
+          <mxGeometry height="340" width="930" x="80" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="JK3a21RiRbw5Lth8xx40-17" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1" value="To-Be" vertex="1">
+          <mxGeometry height="30" width="60" x="90" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="JK3a21RiRbw5Lth8xx40-33" edge="1" parent="1" source="JK3a21RiRbw5Lth8xx40-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="JK3a21RiRbw5Lth8xx40-21">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JK3a21RiRbw5Lth8xx40-18" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Пациент" vertex="1">
+          <mxGeometry height="60" width="30" x="130" y="605" as="geometry" />
+        </mxCell>
+        <mxCell id="JK3a21RiRbw5Lth8xx40-19" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeLast=0;collapsible=1;marginBottom=0;" value="Клиентский портал" vertex="1">
+          <mxGeometry height="120" width="150" x="250" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="JK3a21RiRbw5Lth8xx40-20" parent="JK3a21RiRbw5Lth8xx40-19" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="Запрос на оплату" vertex="1">
+          <mxGeometry height="30" width="150" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="JK3a21RiRbw5Lth8xx40-21" parent="JK3a21RiRbw5Lth8xx40-19" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="Редирект в Payment&#xa;Widget" vertex="1">
+          <mxGeometry height="30" width="150" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="JK3a21RiRbw5Lth8xx40-22" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeLast=0;collapsible=1;marginBottom=0;" value="Платежный шлюз (PCI DSS)" vertex="1">
+          <mxGeometry height="120" width="180" x="470" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="JK3a21RiRbw5Lth8xx40-23" parent="JK3a21RiRbw5Lth8xx40-22" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="Токенизация карты" vertex="1">
+          <mxGeometry height="30" width="180" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="JK3a21RiRbw5Lth8xx40-24" parent="JK3a21RiRbw5Lth8xx40-22" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="Отправка токена в CRM" vertex="1">
+          <mxGeometry height="30" width="180" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="JK3a21RiRbw5Lth8xx40-25" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" value="CRM (Postgres)" vertex="1">
+          <mxGeometry height="70" width="100" x="820" y="585" as="geometry" />
+        </mxCell>
+        <mxCell id="JK3a21RiRbw5Lth8xx40-27" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" value="1С: Бухгалтерия" vertex="1">
+          <mxGeometry height="60" width="100" x="750" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="JK3a21RiRbw5Lth8xx40-28" edge="1" parent="1" source="JK3a21RiRbw5Lth8xx40-19" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;edgeStyle=orthogonalEdgeStyle;" target="JK3a21RiRbw5Lth8xx40-22" value="TLS">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JK3a21RiRbw5Lth8xx40-29" edge="1" parent="1" source="JK3a21RiRbw5Lth8xx40-22" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;edgeStyle=orthogonalEdgeStyle;" target="JK3a21RiRbw5Lth8xx40-25" value="API (токен)">
+          <mxGeometry relative="1" x="0.1765" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="JK3a21RiRbw5Lth8xx40-30" edge="1" parent="1" source="JK3a21RiRbw5Lth8xx40-22" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;edgeStyle=orthogonalEdgeStyle;" target="JK3a21RiRbw5Lth8xx40-27" value="API (сумма, ID)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JK3a21RiRbw5Lth8xx40-31" edge="1" parent="1" source="JK3a21RiRbw5Lth8xx40-25" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;edgeStyle=orthogonalEdgeStyle;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;exitPerimeter=0;" target="JK3a21RiRbw5Lth8xx40-27" value="Логи аудита">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JK3a21RiRbw5Lth8xx40-32" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" value="&lt;b&gt;Усиление:&lt;/b&gt; PII не покидает CRM. В 1С и логах только токены и ID." vertex="1">
+          <mxGeometry height="40" width="330" x="350" y="790" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

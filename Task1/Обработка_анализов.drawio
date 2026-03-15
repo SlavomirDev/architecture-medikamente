@@ -1,0 +1,112 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 YaBrowser/25.12.0.0 Safari/537.36" version="29.6.1">
+  <diagram name="Страница-1" id="Uk5VXE5YXMhADP29fxmQ">
+    <mxGraphModel dx="1188" dy="653" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="yC1SDGAqatefQ3cktqEm-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="" vertex="1">
+          <mxGeometry height="340" width="930" x="40" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="yC1SDGAqatefQ3cktqEm-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1" value="As-Is" vertex="1">
+          <mxGeometry height="30" width="60" x="50" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="yC1SDGAqatefQ3cktqEm-3" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeLast=0;collapsible=1;marginBottom=0;" value="Медик" vertex="1">
+          <mxGeometry height="200" width="170" x="410" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="yC1SDGAqatefQ3cktqEm-4" parent="yC1SDGAqatefQ3cktqEm-3" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="Выписывает направление" vertex="1">
+          <mxGeometry height="30" width="170" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="yC1SDGAqatefQ3cktqEm-5" parent="yC1SDGAqatefQ3cktqEm-3" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="Получает скан по почте" vertex="1">
+          <mxGeometry height="30" width="170" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="yC1SDGAqatefQ3cktqEm-6" parent="yC1SDGAqatefQ3cktqEm-3" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="Сохраняет на диск" vertex="1">
+          <mxGeometry height="30" width="170" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="yC1SDGAqatefQ3cktqEm-7" parent="yC1SDGAqatefQ3cktqEm-3" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="Вносит в Excel" vertex="1">
+          <mxGeometry height="30" width="170" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="yC1SDGAqatefQ3cktqEm-8" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Лаборатория" vertex="1">
+          <mxGeometry height="60" width="30" x="210" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="yC1SDGAqatefQ3cktqEm-9" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" value="Файловый сервер" vertex="1">
+          <mxGeometry height="80" width="120" x="670" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="yC1SDGAqatefQ3cktqEm-11" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;edgeStyle=orthogonalEdgeStyle;" target="yC1SDGAqatefQ3cktqEm-6" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="251" y="196" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yC1SDGAqatefQ3cktqEm-12" edge="1" parent="1" source="yC1SDGAqatefQ3cktqEm-3" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.8;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;edgeStyle=orthogonalEdgeStyle;" target="yC1SDGAqatefQ3cktqEm-9" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="yC1SDGAqatefQ3cktqEm-13" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" value="&lt;b&gt;Риски&lt;/b&gt;: Нет шифрования, PII в имени файла, доступны всем в папке." vertex="1">
+          <mxGeometry height="40" width="320" x="345" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="yC1SDGAqatefQ3cktqEm-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="" vertex="1">
+          <mxGeometry height="460" width="930" x="40" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="yC1SDGAqatefQ3cktqEm-17" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1" value="To-Be" vertex="1">
+          <mxGeometry height="30" width="60" x="50" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="yC1SDGAqatefQ3cktqEm-18" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeLast=0;collapsible=1;marginBottom=0;" value="Медицинская система (EMR)" vertex="1">
+          <mxGeometry height="170" width="180" x="110" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="yC1SDGAqatefQ3cktqEm-19" parent="yC1SDGAqatefQ3cktqEm-18" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="Формирование заказа (PII)" vertex="1">
+          <mxGeometry height="30" width="180" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="yC1SDGAqatefQ3cktqEm-20" parent="yC1SDGAqatefQ3cktqEm-18" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="Отправка через API (TLS)" vertex="1">
+          <mxGeometry height="30" width="180" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="yC1SDGAqatefQ3cktqEm-21" parent="yC1SDGAqatefQ3cktqEm-18" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="Просмотр результатов" vertex="1">
+          <mxGeometry height="30" width="180" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="yC1SDGAqatefQ3cktqEm-22" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeLast=0;collapsible=1;marginBottom=0;" value="API Gateway / ESB" vertex="1">
+          <mxGeometry height="150" width="163" x="377" y="487" as="geometry" />
+        </mxCell>
+        <mxCell id="yC1SDGAqatefQ3cktqEm-23" parent="yC1SDGAqatefQ3cktqEm-22" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="Аутентификация" vertex="1">
+          <mxGeometry height="30" width="163" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="yC1SDGAqatefQ3cktqEm-24" parent="yC1SDGAqatefQ3cktqEm-22" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="Маскирование PII в логах" vertex="1">
+          <mxGeometry height="30" width="163" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="yC1SDGAqatefQ3cktqEm-25" parent="yC1SDGAqatefQ3cktqEm-22" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="Маршрутизация" vertex="1">
+          <mxGeometry height="30" width="163" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="yC1SDGAqatefQ3cktqEm-26" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeLast=0;collapsible=1;marginBottom=0;" value="Лаборатория (LIS)" vertex="1">
+          <mxGeometry height="100" width="140" x="760" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="yC1SDGAqatefQ3cktqEm-27" parent="yC1SDGAqatefQ3cktqEm-26" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="Обработка образца" vertex="1">
+          <mxGeometry height="30" width="140" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="yC1SDGAqatefQ3cktqEm-28" parent="yC1SDGAqatefQ3cktqEm-26" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="Загрузка результата" vertex="1">
+          <mxGeometry height="30" width="140" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="yC1SDGAqatefQ3cktqEm-29" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" value="S3 / Data Lake (шифрованное)" vertex="1">
+          <mxGeometry height="80" width="140" x="760" y="800" as="geometry" />
+        </mxCell>
+        <mxCell id="yC1SDGAqatefQ3cktqEm-30" edge="1" parent="1" source="yC1SDGAqatefQ3cktqEm-18" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.3;exitDx=0;exitDy=0;entryX=0;entryY=0.3;entryDx=0;entryDy=0;edgeStyle=orthogonalEdgeStyle;" target="yC1SDGAqatefQ3cktqEm-22" value="API (PII)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="yC1SDGAqatefQ3cktqEm-31" edge="1" parent="1" source="yC1SDGAqatefQ3cktqEm-22" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.7;exitDx=0;exitDy=0;entryX=0;entryY=0.7;entryDx=0;entryDy=0;edgeStyle=orthogonalEdgeStyle;" target="yC1SDGAqatefQ3cktqEm-26" value="API (ID, без PII)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="yC1SDGAqatefQ3cktqEm-32" edge="1" parent="1" source="yC1SDGAqatefQ3cktqEm-26" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;edgeStyle=orthogonalEdgeStyle;" target="yC1SDGAqatefQ3cktqEm-29" value="Ссылка на файл (TLS)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="yC1SDGAqatefQ3cktqEm-33" edge="1" parent="1" source="yC1SDGAqatefQ3cktqEm-26" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;edgeStyle=orthogonalEdgeStyle;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="yC1SDGAqatefQ3cktqEm-22" value="Результат (ID)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="830" y="700" />
+              <mxPoint x="458" y="700" />
+              <mxPoint x="458" y="637" />
+            </Array>
+            <mxPoint x="450" y="660" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yC1SDGAqatefQ3cktqEm-34" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;" value="&lt;b&gt;Усиление:&lt;/b&gt; Лаборатория не видит PII (только ID заказа). Аудит через Gateway." vertex="1">
+          <mxGeometry height="40" width="330" x="340" y="850" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
